@@ -3,314 +3,139 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mr. Perfect - trusted home services in Hubballi and Dharwad.">
 <title>Mr. Perfect | Your Home. Our Responsibility.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root {
-  --navy: #10152d;
-  --purple: #6c4cff;
-  --orange: #ff8a35;
-  --light: #f7f7fc;
-  --text: #20243a;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: 'DM Sans', sans-serif;
-  color: var(--text);
-  background: white;
-  overflow-x: hidden;
-}
-h1,h2,h3 { font-family: 'Outfit', sans-serif; }
-a { text-decoration: none; color: inherit; }
-
-nav {
-  position: sticky; top: 0; z-index: 20;
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 18px 7%;
-  background: rgba(255,255,255,.94);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid #eee;
-}
-.logo { font: 800 27px 'Outfit'; color: var(--navy); }
-.logo span { color: var(--purple); }
-.nav-links { display:flex; gap:28px; align-items:center; font-size:14px; font-weight:600; }
-.nav-links a:hover { color:var(--purple); }
-.btn {
-  display:inline-block; border:0; cursor:pointer;
-  background:var(--purple); color:white;
-  padding:14px 23px; border-radius:12px;
-  font-weight:700; transition:.25s;
-  box-shadow:0 8px 22px #6c4cff35;
-}
-.btn:hover { transform:translateY(-3px); background:#5738e9; }
-.menu-btn { display:none; border:0; background:none; font-size:25px; }
-
-.hero {
-  min-height:650px; padding:90px 7%;
-  display:grid; grid-template-columns:1.1fr .9fr;
-  align-items:center; gap:40px;
-  background:radial-gradient(circle at 85% 20%,#eeeaff 0,transparent 35%),
-             linear-gradient(135deg,#fbfaff,#f4f2ff);
-  position:relative; overflow:hidden;
-}
-.hero:before {
-  content:""; position:absolute; width:350px; height:350px;
-  background:#ffb77a35; border-radius:50%;
-  right:-100px; bottom:-150px; filter:blur(5px);
-}
-.eyebrow {
-  display:inline-block; background:#ebe7ff; color:var(--purple);
-  padding:9px 15px; border-radius:30px;
-  font-size:12px; font-weight:800; letter-spacing:1px;
-  margin-bottom:23px;
-}
-.hero h1 {
-  font-size:clamp(44px,6vw,72px);
-  line-height:1.06; letter-spacing:-2px;
-  color:var(--navy); max-width:650px;
-}
-.hero h1 span { color:var(--purple); }
-.hero p {
-  font-size:17px; line-height:1.8; color:#666b80;
-  max-width:520px; margin:24px 0 30px;
-}
-.hero-buttons { display:flex; gap:14px; flex-wrap:wrap; }
-.btn-outline {
-  display:inline-block; padding:13px 22px;
-  border:1px solid #d9d5ef; border-radius:12px;
-  font-weight:700; background:white;
-}
-.hero-visual {
-  min-height:410px; position:relative;
-  display:flex; align-items:center; justify-content:center;
-}
-.visual-circle {
-  width:min(370px,85vw); aspect-ratio:1;
-  background:linear-gradient(145deg,#765dff,#4930ca);
-  border-radius:48% 52% 58% 42%;
-  display:flex; align-items:center; justify-content:center;
-  box-shadow:0 30px 70px #6246df40;
-  animation:float 5s ease-in-out infinite;
-}
-.house { font-size:150px; filter:drop-shadow(0 15px 10px #21165b40); }
-.float-card {
-  position:absolute; background:white; border-radius:16px;
-  padding:14px 18px; box-shadow:0 12px 35px #20204a18;
-  font-size:13px; font-weight:700;
-  animation:float 4s ease-in-out infinite;
-}
-.float-card small { display:block; color:#777; font-weight:500; margin-top:4px; }
-.card-one { top:55px; left:0; }
-.card-two { bottom:50px; right:0; animation-delay:1s; }
-@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-15px)} }
-
-.trust-strip {
-  display:flex; justify-content:center; gap:50px; flex-wrap:wrap;
-  padding:25px 7%; background:white;
-  border-bottom:1px solid #eee;
-}
-.trust-strip span { font-size:14px; font-weight:700; color:#555b70; }
-
-.section { padding:85px 7%; }
-.section-head { text-align:center; max-width:650px; margin:0 auto 45px; }
-.section-head .tag { color:var(--purple); font-size:12px; font-weight:800; letter-spacing:2px; }
-.section-head h2 { font-size:clamp(32px,4vw,45px); color:var(--navy); margin:12px 0; }
-.section-head p { color:#777b8d; line-height:1.7; }
-
-.services { background:var(--light); }
-.service-grid {
-  display:grid; grid-template-columns:repeat(3,1fr); gap:20px;
-}
-.service-card {
-  background:white; border:1px solid #eeedf5;
-  padding:27px; border-radius:20px;
-  transition:.3s; position:relative; overflow:hidden;
-}
-.service-card:hover {
-  transform:translateY(-8px);
-  box-shadow:0 18px 45px #30246a12;
-  border-color:#c8bdff;
-}
-.service-icon {
-  width:58px; height:58px; border-radius:16px;
-  display:grid; place-items:center; font-size:28px;
-  background:#f0edff; margin-bottom:20px;
-}
-.service-card h3 { font-size:20px; margin-bottom:9px; color:var(--navy); }
-.service-card p { font-size:14px; color:#7b7f90; line-height:1.6; }
-.service-card a { display:inline-block; color:var(--purple); font-weight:700; font-size:13px; margin-top:19px; }
-
-.how { background:white; }
-.steps { display:grid; grid-template-columns:repeat(3,1fr); gap:25px; }
-.step { text-align:center; padding:25px; }
-.step-number {
-  width:65px; height:65px; display:grid; place-items:center;
-  background:#eeeaff; color:var(--purple);
-  border-radius:20px; font:800 25px 'Outfit';
-  margin:0 auto 20px;
-}
-.step h3 { margin-bottom:10px; color:var(--navy); }
-.step p { color:#777b8d; font-size:14px; line-height:1.7; }
-
-.cta {
-  margin:0 7% 85px; padding:65px 7%;
-  border-radius:28px; text-align:center;
-  color:white; background:linear-gradient(120deg,#171a39,#4932a7);
-  position:relative; overflow:hidden;
-}
-.cta:after {
-  content:""; position:absolute; width:280px; height:280px;
-  border-radius:50%; background:#ffffff0b; right:-70px; top:-130px;
-}
-.cta h2 { font-size:clamp(30px,4vw,44px); margin-bottom:15px; }
-.cta p { color:#d5d1ef; margin-bottom:25px; }
-.cta .btn { background:var(--orange); box-shadow:none; }
-
-footer {
-  padding:35px 7%; background:#10152d; color:#c5c7d5;
-  display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;
-}
-footer .logo { color:white; }
-footer p { font-size:13px; margin-top:9px; }
-
-.reveal { opacity:0; transform:translateY(25px); transition:opacity .7s,transform .7s; }
-.reveal.show { opacity:1; transform:translateY(0); }
-
-@media(max-width:800px) {
-  .nav-links {
-    display:none; position:absolute; top:70px; left:0; right:0;
-    background:white; padding:25px; flex-direction:column;
-    box-shadow:0 12px 20px #0001;
-  }
-  .nav-links.open { display:flex; }
-  .menu-btn { display:block; }
-  nav .btn { display:none; }
-  .hero { grid-template-columns:1fr; padding-top:65px; text-align:center; }
-  .hero p { margin-left:auto; margin-right:auto; }
-  .hero-buttons { justify-content:center; }
-  .hero-visual { min-height:340px; }
-  .visual-circle { width:280px; }
-  .house { font-size:110px; }
-  .service-grid { grid-template-columns:repeat(2,1fr); }
-  .steps { grid-template-columns:1fr; }
-  .card-one { left:0; }
-}
-@media(max-width:520px) {
-  .service-grid { grid-template-columns:1fr; }
-  .trust-strip { gap:17px; }
-  .hero h1 { letter-spacing:-1px; }
-  .section { padding:65px 6%; }
-  .cta { margin-left:5%; margin-right:5%; padding:50px 22px; }
-}
+:root{--ink:#11110f;--panel:#1b1b18;--gold:#d5ad55;--gold2:#f0d58f;--cream:#f7f3e9;--muted:#a9a69d;--line:rgba(213,173,85,.2);--green:#25d366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,90%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(17,17,15,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;font-size:24px;letter-spacing:-1px}.brand b{color:var(--gold)}.brand small{display:block;font-size:9px;letter-spacing:2.4px;color:var(--muted);font-weight:600;margin-top:1px}.links{display:flex;gap:28px;align-items:center;color:#d1cec5;font-size:13px;font-weight:600}.links a:hover{color:var(--gold2)}.btn{border:0;display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,var(--gold2),#bd8d35);color:#17140d;font-weight:800;padding:13px 20px;border-radius:8px;cursor:pointer;transition:.25s;box-shadow:0 8px 25px #d5ad5525}.btn:hover{transform:translateY(-3px);filter:brightness(1.06)}.btn.secondary{background:transparent;color:var(--gold2);border:1px solid var(--line);box-shadow:none}.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold2);font-size:22px;border-radius:7px;padding:5px 11px}
+.hero{position:relative;overflow:hidden;padding:92px 0 80px;background:radial-gradient(ellipse at 80% 25%,#60471935,transparent 35%),linear-gradient(120deg,#11110f,#171610 65%,#211b10)}
+.hero:after{content:"";position:absolute;width:460px;height:460px;border:1px solid #d5ad5522;border-radius:50%;right:-170px;top:-180px;box-shadow:0 0 0 55px #d5ad5508,0 0 0 110px #d5ad5505;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);color:var(--gold2);border-radius:30px;padding:8px 13px;font-size:10px;letter-spacing:1.8px;font-weight:800}.dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+h1,h2,h3,p{margin-top:0}.hero h1{font:800 clamp(42px,6vw,72px)/1.04 "Playfair Display",serif;letter-spacing:-1.8px;margin:23px 0 20px;max-width:680px}.hero h1 em{font-style:normal;color:var(--gold2)}.hero-copy{max-width:540px;color:#c2beb3;line-height:1.8;font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.location{margin-top:27px;color:var(--muted);font-size:12px}.location strong{color:var(--gold2)}
+.hero-art{min-height:390px;position:relative;display:grid;place-items:center}.halo{width:min(350px,75vw);aspect-ratio:1;border-radius:50%;border:1px solid #d5ad5570;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#c69b4930,#171610 65%);box-shadow:0 0 90px #d5ad5518,inset 0 0 50px #d5ad5510;animation:glow 5s ease-in-out infinite}.halo:before,.halo:after{content:"";position:absolute;border:1px dashed #d5ad5550;border-radius:50%;inset:22px;animation:spin 30s linear infinite}.halo:after{inset:-25px;border-style:solid;border-color:#d5ad5520;animation-direction:reverse}.house-icon{font-size:125px;filter:drop-shadow(0 15px 22px #000);animation:float 5s ease-in-out infinite}.float{position:absolute;background:#222119;border:1px solid var(--line);border-radius:10px;padding:13px 16px;box-shadow:0 15px 35px #0006;font-size:12px;color:var(--cream);animation:float 4s ease-in-out infinite}.float b{color:var(--gold2);display:block;font-size:13px;margin-bottom:3px}.float.one{top:35px;left:-5px}.float.two{bottom:38px;right:-8px;animation-delay:1.2s}
+@keyframes float{50%{transform:translateY(-12px)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes glow{50%{box-shadow:0 0 115px #d5ad5527,inset 0 0 70px #d5ad5518}}
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#151511}.trust-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:19px 0}.trust-item{text-align:center;color:#d6d1c5;font-size:12px;font-weight:700}.trust-item span{color:var(--gold);margin-right:7px;font-size:16px}
+section{padding:82px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 38px}.kicker{font-size:10px;letter-spacing:2.5px;color:var(--gold);font-weight:800}.section-head h2{font:700 clamp(30px,4vw,43px)/1.15 "Playfair Display",serif;margin:12px 0;color:var(--cream)}.section-head p{color:var(--muted);line-height:1.7;font-size:14px}
+.services{background:#151511}.toolbar{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap}.search{background:#20201b;border:1px solid var(--line);border-radius:8px;padding:12px 15px;color:var(--cream);min-width:min(100%,280px);outline:none}.search:focus{border-color:var(--gold)}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;color:#d1cbbb;padding:9px 13px;border-radius:30px;font-size:11px;cursor:pointer}.filter.active,.filter:hover{background:var(--gold);color:#17140d;border-color:var(--gold);font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:linear-gradient(145deg,#22221d,#1a1a16);border:1px solid #d5ad5520;border-radius:13px;padding:22px;transition:.28s;position:relative;overflow:hidden}.service:before{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:#d5ad5508;right:-55px;top:-55px}.service:hover{transform:translateY(-6px);border-color:#d5ad5575;box-shadow:0 18px 40px #0005}.service-top{display:flex;justify-content:space-between;align-items:center}.ico{width:48px;height:48px;display:grid;place-items:center;border-radius:11px;background:#d5ad5515;color:var(--gold2);font-size:23px}.estimate{font-size:11px;color:var(--gold2);font-weight:800}.service h3{font-size:17px;margin:17px 0 7px}.service p{color:var(--muted);font-size:12px;line-height:1.6;min-height:38px}.service-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding-top:13px;border-top:1px solid #ffffff10}.service-bottom small{color:#aaa69a;font-size:10px}.book{background:none;border:0;color:var(--gold2);font-weight:800;font-size:11px;cursor:pointer}.price-note{font-size:11px;color:#aaa69a;margin-top:20px;line-height:1.6}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:25px;border:1px solid var(--line);border-radius:12px;background:#191914}.num{font:700 30px "Playfair Display";color:var(--gold);margin-bottom:20px}.step h3{font-size:16px}.step p{font-size:12px;color:var(--muted);line-height:1.7;margin:0}
+.partner{background:linear-gradient(110deg,#201b10,#151511);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.partner-row{display:flex;justify-content:space-between;align-items:center;gap:25px}.partner h2{font:700 35px "Playfair Display";margin:12px 0}.partner p{color:var(--muted);font-size:13px;line-height:1.7;max-width:570px;margin:0}
+.cta{margin:75px auto;background:linear-gradient(115deg,#2b2415,#191811);border:1px solid #d5ad5545;border-radius:16px;padding:45px;text-align:center;position:relative;overflow:hidden}.cta h2{font:700 35px "Playfair Display";margin:10px 0}.cta p{color:var(--muted);font-size:13px}.cta .btn{margin-top:10px}
+footer{border-top:1px solid var(--line);padding:35px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:var(--gold2)}.foot p{margin:8px 0 0}
+.reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+.modal-backdrop{position:fixed;inset:0;background:#000b;z-index:50;display:none;place-items:center;padding:18px}.modal-backdrop.open{display:grid}.modal{width:min(500px,100%);max-height:90vh;overflow:auto;background:#1c1c17;border:1px solid #d5ad5555;border-radius:15px;padding:25px;box-shadow:0 30px 80px #0009}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.modal h2{font:700 25px "Playfair Display";margin:0}.close{background:none;border:0;color:var(--cream);font-size:25px;cursor:pointer}.modal-intro{color:var(--muted);font-size:12px;line-height:1.6}.field{margin-top:13px}.field label{display:block;font-size:11px;color:var(--gold2);font-weight:700;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px;border-radius:7px;border:1px solid #ffffff22;background:#11110f;color:var(--cream);outline:none}.field textarea{min-height:75px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}.modal .btn{width:100%;margin-top:18px}.disclaimer{font-size:10px;color:#aaa69a;margin-top:12px;line-height:1.5}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:white;font-size:26px;box-shadow:0 8px 25px #0006;transition:.2s}.wa-float:hover{transform:scale(1.08)}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#171711;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero{padding:65px 0 55px}.hero-grid{grid-template-columns:1fr;text-align:center;gap:12px}.hero-copy{margin:auto}.hero-actions{justify-content:center}.hero-art{min-height:300px}.halo{width:250px}.house-icon{font-size:95px}.float.one{left:0;top:10px}.float.two{right:0;bottom:10px}.trust-row{grid-template-columns:repeat(2,1fr);row-gap:17px}.grid{grid-template-columns:repeat(2,1fr)}.partner-row{align-items:flex-start;flex-direction:column}.how-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.toolbar{align-items:stretch}.search{width:100%}.filters{overflow:auto;flex-wrap:nowrap;padding-bottom:5px}.filter{white-space:nowrap}.section-head h2{font-size:32px}.cta{padding:35px 18px}.cta h2{font-size:29px}.hero h1{font-size:44px}.foot{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
-
 <body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">MR. <b>PERFECT.</b><small>YOUR HOME. OUR RESPONSIBILITY.</small></a>
+  <nav class="links" id="navLinks"><a href="#services">Services</a><a href="#how">How it works</a><a href="#partners">Become a partner</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#services">Explore services ↗</a>
+  <button class="menu" aria-label="Open menu" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+</div></header>
 
-<nav>
-  <a href="#" class="logo">Mr. <span>Perfect.</span></a>
-  <div class="nav-links" id="navLinks">
-    <a href="#services">Services</a>
-    <a href="#how">How It Works</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact</a>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div class="reveal">
+    <span class="eyebrow"><span class="dot"></span> HOME SERVICES, MADE SIMPLE</span>
+    <h1>Your home deserves <em>Mr. Perfect.</em></h1>
+    <p class="hero-copy">From everyday repairs to essential home care, find the right service professional without the hassle. Tell us what needs fixing — we'll help you take it forward.</p>
+    <div class="hero-actions"><a class="btn" href="#services">Find a service <span>↗</span></a><a class="btn secondary" href="#how">How it works</a></div>
+    <div class="location">Currently launching in <strong>Hubballi – Dharwad, Karnataka</strong></div>
   </div>
-  <a href="#contact" class="btn">Book a Service</a>
-  <button class="menu-btn" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
-</nav>
+  <div class="hero-art reveal"><div class="halo"><div class="house-icon">⌂</div></div><div class="float one"><b>One place. Many solutions.</b>Everyday home assistance</div><div class="float two"><b>Made for your home</b>Simple. Helpful. Reliable.</div></div>
+</div></section>
 
-<header class="hero">
-  <div class="hero-content reveal">
-    <span class="eyebrow">YOUR HOME SERVICE PARTNER</span>
-    <h1>Life gets busy.<br><span>We fix the little things.</span></h1>
-    <p>From a leaking tap to a complete home makeover, find dependable professionals for your everyday home needs — all in one place.</p>
-    <div class="hero-buttons">
-      <a href="#contact" class="btn">Get Your Problem Fixed ↗</a>
-      <a href="#services" class="btn-outline">Explore Services</a>
-    </div>
-  </div>
-  <div class="hero-visual">
-    <div class="visual-circle"><div class="house">🏠</div></div>
-    <div class="float-card card-one">✨ One place. Every solution.<small>Home services made simple</small></div>
-    <div class="float-card card-two">🛠️ Your home, our care.<small>We're here to help</small></div>
-  </div>
-</header>
+<div class="trust"><div class="wrap trust-row"><div class="trust-item"><span>✦</span>Multiple home services</div><div class="trust-item"><span>✓</span>Convenient enquiries</div><div class="trust-item"><span>⌂</span>Local launch</div><div class="trust-item"><span>♡</span>Customer-first support</div></div></div>
 
-<div class="trust-strip">
-  <span>✓ Convenient Booking</span>
-  <span>✓ Multiple Home Services</span>
-  <span>✓ Customer-first Approach</span>
-</div>
+<section class="services" id="services"><div class="wrap">
+  <div class="section-head reveal"><span class="kicker">OUR SERVICES</span><h2>What can we help you fix?</h2><p>Explore popular home services and send us your requirement. We'll get back to you with the next steps.</p></div>
+  <div class="toolbar"><input class="search" id="search" placeholder="Search a service..." aria-label="Search services"><div class="filters"><button class="filter active" data-filter="All">All services</button><button class="filter" data-filter="Repairs">Repairs</button><button class="filter" data-filter="Cleaning">Cleaning</button><button class="filter" data-filter="Home care">Home care</button></div></div>
+  <div class="grid" id="serviceGrid">
+    <article class="service reveal" data-category="Repairs" data-name="Electrical repair"><div class="service-top"><div class="ico">ϟ</div><span class="estimate">₹199–₹599*</span></div><h3>Electrical services</h3><p>Switches, fans, lights, minor wiring checks and common electrical repairs.</p><div class="service-bottom"><small>Inspection / minor work estimate</small><button class="book" data-service="Electrical services">Book enquiry ↗</button></div></article>
+    <article class="service reveal" data-category="Repairs" data-name="Plumbing"><div class="service-top"><div class="ico">♧</div><span class="estimate">₹199–₹699*</span></div><h3>Plumbing</h3><p>Tap leaks, drainage concerns, pipe fittings and bathroom fixtures.</p><div class="service-bottom"><small>Minor repair estimate</small><button class="book" data-service="Plumbing">Book enquiry ↗</button></div></article>
+    <article class="service reveal" data-category="Repairs" data-name="AC service"><div class="service-top"><div class="ico">❄</div><span class="estimate">₹499–₹999*</span></div><h3>AC services</h3><p>Routine servicing, inspection and installation enquiries for home AC units.</p><div class="service-bottom"><small>Basic service estimate</small><button class="book" data-service="AC services">Book enquiry ↗</button></div></article>
+    <article class="service reveal" data-category="Cleaning" data-name="Home cleaning"><div class="service-top"><div class="ico">✧</div><span class="estimate">₹799–₹2,499*</span></div><h3>Home cleaning</h3><p>Deep-cleaning enquiries for rooms, kitchens, bathrooms and more.</p><div class="service-bottom"><small>Starting estimate; scope varies</small><button class="book" data-service="Home cleaning">Book enquiry ↗</button></div></article>
+    <article class="service reveal" data-category="Repairs" data-name="Carpentry"><div class="service-top"><div class="ico">⌁</div><span class="estimate">₹249–₹799*</span></div><h3>Carpentry</h3><p>Door adjustments, shelves, fittings and furniture repair enquiries.</p><div class="service-bottom"><small>Minor work estimate</small><button class="book" data-service="Carpentry">Book enquiry ↗</button></div></article>
+    <article class="service reveal" data-category="Home care" data-name="Painting"><div class="service-top"><div class="ico">◈</div><span class="estimate">Quote on request</span></div><h3>Painting</h3><p>Interior refreshes, wall painting and finishing work for your home.</p><div class="service-bottom"><small>Depends on area and materials</small><button class="book" data-service="Painting">Book enquiry ↗</button></div></article>
+    <article class="service reveal" data-category="Repairs" data-name="Appliance repair"><div class="service-top"><div class="ico">⌘</div><span class="estimate">₹249–₹699*</span></div><h3>Appliance repair</h3><p>Enquiries for common household appliance inspection and repair.</p><div class="service-bottom"><small>Inspection estimate</small><button class="book" data-service="Appliance repair">Book enquiry ↗</button></div></article>
+    <article class="service reveal" data-category="Home care" data-name="Furniture assembly"><div class="service-top"><div class="ico">▱</div><span class="estimate">₹299–₹899*</span></div><h3>Furniture & fittings</h3><p>Assembly, mounting, curtain rods and everyday fitting assistance.</p><div class="service-bottom"><small>Basic work estimate</small><button class="book" data-service="Furniture & fittings">Book enquiry ↗</button></div></article>
+    <article class="service reveal" data-category="Home care" data-name="Other home services"><div class="service-top"><div class="ico">＋</div><span class="estimate">Tell us what you need</span></div><h3>Something else?</h3><p>Have a different household requirement? Send us the details.</p><div class="service-bottom"><small>Custom enquiry</small><button class="book" data-service="Other home services">Book enquiry ↗</button></div></article>
+  </div>
+  <p class="price-note">*Indicative launch estimates only, not confirmed quotations or guaranteed prices. Final charges depend on the job, location, materials and professional assessment. Confirm the actual local rates before publishing this site to customers.</p>
+</div></section>
 
-<section class="section services" id="services">
-  <div class="section-head reveal">
-    <span class="tag">WHAT WE DO</span>
-    <h2>Every home problem has a solution.</h2>
-    <p>One trusted destination for the services that keep your home running smoothly.</p>
-  </div>
-  <div class="service-grid">
-    <article class="service-card reveal"><div class="service-icon">⚡</div><h3>Electrical</h3><p>Switches, wiring, lighting, fans and electrical maintenance.</p><a href="#contact">Request service →</a></article>
-    <article class="service-card reveal"><div class="service-icon">🚿</div><h3>Plumbing</h3><p>Leaking taps, pipe repairs, bathroom fittings and water issues.</p><a href="#contact">Request service →</a></article>
-    <article class="service-card reveal"><div class="service-icon">❄️</div><h3>AC Services</h3><p>AC installation, servicing, maintenance and troubleshooting.</p><a href="#contact">Request service →</a></article>
-    <article class="service-card reveal"><div class="service-icon">🧹</div><h3>Home Cleaning</h3><p>Deep cleaning and everyday home cleaning solutions.</p><a href="#contact">Request service →</a></article>
-    <article class="service-card reveal"><div class="service-icon">🪚</div><h3>Carpentry</h3><p>Furniture repairs, fittings, doors and custom woodwork.</p><a href="#contact">Request service →</a></article>
-    <article class="service-card reveal"><div class="service-icon">🎨</div><h3>Painting</h3><p>Freshen up your home with painting and finishing services.</p><a href="#contact">Request service →</a></article>
-    <article class="service-card reveal"><div class="service-icon">🔧</div><h3>Appliance Repair</h3><p>Help with common household appliance maintenance and repairs.</p><a href="#contact">Request service →</a></article>
-    <article class="service-card reveal"><div class="service-icon">🛋️</div><h3>Home Maintenance</h3><p>Small fixes, installations and general household assistance.</p><a href="#contact">Request service →</a></article>
-    <article class="service-card reveal"><div class="service-icon">🏡</div><h3>More Services</h3><p>Have a different home-service requirement? Let us know.</p><a href="#contact">Tell us what you need →</a></article>
-  </div>
-</section>
+<section id="how"><div class="wrap"><div class="section-head reveal"><span class="kicker">A SIMPLE PROCESS</span><h2>Three steps to a simpler day.</h2><p>Start with a quick enquiry. We'll coordinate the next steps with you.</p></div><div class="how-grid"><div class="step reveal"><div class="num">01</div><h3>Tell us what you need</h3><p>Choose a service and share a short description of the issue.</p></div><div class="step reveal"><div class="num">02</div><h3>We coordinate</h3><p>Our team follows up to understand the requirement and availability.</p></div><div class="step reveal"><div class="num">03</div><h3>Get it sorted</h3><p>We help arrange the service and follow up on your experience.</p></div></div></div></section>
 
-<section class="section how" id="how">
-  <div class="section-head reveal">
-    <span class="tag">SIMPLE & CONVENIENT</span>
-    <h2>Getting things fixed is easy.</h2>
-    <p>No complicated process. Just three simple steps.</p>
-  </div>
-  <div class="steps">
-    <div class="step reveal"><div class="step-number">01</div><h3>Tell us your problem</h3><p>Share what you need help with and where you need the service.</p></div>
-    <div class="step reveal"><div class="step-number">02</div><h3>We connect you</h3><p>We help arrange a suitable service professional for your requirement.</p></div>
-    <div class="step reveal"><div class="step-number">03</div><h3>Get it fixed</h3><p>Get your home service arranged with a simple customer experience.</p></div>
-  </div>
-</section>
+<section class="partner" id="partners"><div class="wrap partner-row"><div><span class="kicker">GROW WITH MR. PERFECT</span><h2>Are you a skilled professional?</h2><p>We're building a network of service professionals across Hubballi–Dharwad. If you provide electrical, plumbing, cleaning, repair or other home services, we'd like to hear from you.</p></div><button class="btn secondary" id="partnerBtn">Join as a service partner ↗</button></div></section>
 
-<section class="cta reveal" id="contact">
-  <h2>Something needs fixing?</h2>
-  <p>Don't let small problems become big headaches.</p>
-  <a class="btn" href="mailto:hello@mrperfect.in?subject=Mr.%20Perfect%20Service%20Enquiry">Tell Mr. Perfect ↗</a>
-</section>
+<div class="wrap"><section class="cta" id="contact"><span class="kicker">LET'S GET IT FIXED</span><h2>One message can get things moving.</h2><p>Tell Mr. Perfect what your home needs. We'll take it from there.</p><button class="btn" id="generalBtn">Send a WhatsApp enquiry ↗</button></section></div>
+</main>
 
-<footer id="about">
-  <div>
-    <div class="logo">Mr. <span>Perfect.</span></div>
-    <p>Your Home. Our Responsibility.</p>
-  </div>
-  <div>
-    <strong>Serving Hubballi – Dharwad</strong>
-    <p>More locations coming soon.</p>
-  </div>
-  <div>
-    <strong>Contact</strong>
-    <p>hello@mrperfect.in</p>
-  </div>
-  <p>© 2026 Mr. Perfect. All rights reserved.</p>
-</footer>
+<footer><div class="wrap foot"><div><a class="brand" href="#">MR. <b>PERFECT.</b><small>YOUR HOME. OUR RESPONSIBILITY.</small></a><p>Home services made simpler.</p></div><div><strong>Launch location</strong><p>Hubballi – Dharwad, Karnataka</p></div><div><strong>Customer enquiries</strong><p>WhatsApp booking · English support</p></div><div>© 2026 Mr. Perfect. All rights reserved.</div></div></footer>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal">
+  <div class="modal-head"><h2 id="modalTitle">Book a service enquiry</h2><button class="close" id="closeModal" aria-label="Close">×</button></div>
+  <p class="modal-intro">Share a few details. We'll open WhatsApp with your enquiry ready to send.</p>
+  <form id="bookingForm">
+    <div class="field"><label for="service">Service required</label><select id="service" required></select></div>
+    <div class="field"><label for="customerName">Your name</label><input id="customerName" required placeholder="Enter your name"></div>
+    <div class="field"><label for="phone">Your phone number</label><input id="phone" inputmode="tel" required placeholder="10-digit mobile number"></div>
+    <div class="field"><label for="area">Area / locality</label><input id="area" required placeholder="e.g. Vidya Nagar, Hubballi"></div>
+    <div class="field"><label for="details">Describe the problem</label><textarea id="details" placeholder="Tell us briefly what needs to be fixed"></textarea></div>
+    <button class="btn" type="submit">Continue to WhatsApp ↗</button>
+  </form>
+  <p class="disclaimer">Sending this enquiry does not confirm a booking. Our team will contact you to confirm service availability, final price and timing.</p>
+</div></div>
+<a class="wa-float" href="#" id="floatingWhatsApp" aria-label="WhatsApp enquiry" title="WhatsApp enquiry">✆</a>
 
 <script>
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if(entry.isIntersecting) {
-      entry.target.classList.add('show');
-      observer.unobserve(entry.target);
-    }
-  });
-},{threshold:0.12});
+// IMPORTANT: Replace this with your WhatsApp Business number, including country code, without + or spaces.
+// Example format for India: 91XXXXXXXXXX
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";
 
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+const backdrop=document.getElementById("modalBackdrop");
+const serviceSelect=document.getElementById("service");
+const serviceNames=["Electrical services","Plumbing","AC services","Home cleaning","Carpentry","Painting","Appliance repair","Furniture & fittings","Other home services"];
+serviceNames.forEach(name=>{const o=document.createElement("option");o.value=name;o.textContent=name;serviceSelect.appendChild(o)});
+function openBooking(service){serviceSelect.value=service||serviceNames[0];backdrop.classList.add("open");document.getElementById("customerName").focus()}
+function closeBooking(){backdrop.classList.remove("open")}
+document.querySelectorAll(".book").forEach(btn=>btn.addEventListener("click",()=>openBooking(btn.dataset.service)));
+document.getElementById("closeModal").addEventListener("click",closeBooking);
+backdrop.addEventListener("click",e=>{if(e.target===backdrop)closeBooking()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeBooking()});
+function sendWhatsApp(message){
+  if(WHATSAPP_NUMBER.includes("X")){alert("Please add your WhatsApp Business number in the website code first. Find WHATSAPP_NUMBER near the bottom of index.html.");return}
+  window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank","noopener");
+}
+document.getElementById("bookingForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const name=document.getElementById("customerName").value.trim();
+  const phone=document.getElementById("phone").value.trim();
+  const area=document.getElementById("area").value.trim();
+  const details=document.getElementById("details").value.trim();
+  if(!/^[0-9+\-\s]{10,15}$/.test(phone)){alert("Please enter a valid contact number.");return}
+  const msg=`Hello Mr. Perfect! I would like to enquire about a home service.\n\nService: ${serviceSelect.value}\nName: ${name}\nPhone: ${phone}\nArea: ${area}\nProblem: ${details||"Not specified"}\n\nPlease contact me with availability and final pricing.`;
+  closeBooking();sendWhatsApp(msg);
+});
+document.getElementById("generalBtn").addEventListener("click",()=>sendWhatsApp("Hello Mr. Perfect! I would like to enquire about a home service in Hubballi–Dharwad. Please contact me."));
+document.getElementById("floatingWhatsApp").addEventListener("click",e=>{e.preventDefault();sendWhatsApp("Hello Mr. Perfect! I have a home service enquiry.")});
+document.getElementById("partnerBtn").addEventListener("click",()=>sendWhatsApp("Hello Mr. Perfect! I am interested in registering as a service partner. Please share the details."));
+const search=document.getElementById("search");let activeFilter="All";
+function filterServices(){const q=search.value.toLowerCase();document.querySelectorAll(".service").forEach(card=>{const matchText=(card.dataset.name+" "+card.innerText).toLowerCase().includes(q);const matchCat=activeFilter==="All"||card.dataset.category===activeFilter;card.style.display=matchText&&matchCat?"":"none"})}
+search.addEventListener("input",filterServices);
+document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));btn.classList.add("active");activeFilter=btn.dataset.filter;filterServices()}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 </script>
-
 </body>
 </html>
